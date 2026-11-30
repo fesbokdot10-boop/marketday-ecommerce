@@ -36,7 +36,7 @@ Product image uploads use the public `product-images` Storage bucket created by 
 
 ## Deploy on GitHub Pages
 
-The workflow in `.github/workflows/deploy.yml` builds and deploys the site whenever changes are pushed to `main`. The project is configured for the `marketday-ecommerce` repository path.
+The workflow in `.github/workflows/deploy.yml` builds and deploys the site whenever changes are pushed to the default branch. The project is configured for the `marketday-ecommerce` repository path.
 
 Add these repository **Actions secrets** before deploying:
 

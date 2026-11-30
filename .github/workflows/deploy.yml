@@ -3,7 +3,7 @@ name: Deploy Marketday to GitHub Pages
 on:
   push:
     branches:
-      - main
+      - pages-safe
   workflow_dispatch:
 
 permissions:
